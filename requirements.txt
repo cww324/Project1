@@ -1,0 +1,10 @@
+pandas>=2.2
+pyarrow>=17.0   # for parquet saving
+ccxt>=4.3.0     # for exchange data
+
+
+## Future techs ##
+## xgboost
+## scikit-learn
+## vectorbt
+## pandas-ta

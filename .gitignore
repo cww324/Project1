@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env
+data/lake/
+data/warehouse/
+models/
+reports/
